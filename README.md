@@ -45,6 +45,14 @@ A responsive Tic Tac Toe game built using **HTML, CSS, and JavaScript**. This pr
 - Template Literals
 - Code Organization
 - Debugging
+  
+  ## 🔗 Live Demo
+
+🌐 https://apeksha-singh09.github.io/tic-tac-toe-game/
+
+## 📂 GitHub Repository
+
+https://github.com/apeksha-singh09/tic-tac-toe-game
 
 ## 📂 Project Structure
 
